@@ -1,13 +1,11 @@
-<!-- ========== 1. BANNER (venom, dark, twinkling) ========== -->
+<!-- ========== 1. BANNER (void, white pixel stars) ========== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,100:302b63&height=200&text=Akash%20Sarkar&fontColor=ffffff&fontSize=55&animation=twinkling" width="100%" />
+  <img src="assets/banner.svg" width="100%" alt="Akash Sarkar" />
 </div>
 
 <!-- ========== 2. INTRO ========== -->
-<h1 align="center">Hey, I'm Akash Sarkar 👋</h1>
 <p align="center">
-  2nd year B.Tech CSE student who loves learning new things,
-  writing code, and exploring cybersecurity.
+  2nd year B.Tech CSE student who loves learning new things, writing code, and exploring cybersecurity.
 </p>
 
 <!-- ========== 3. GIF (PLACEHOLDER: replace the src with your own GIF link) ========== -->
@@ -18,8 +16,10 @@
 ###
 
 <!-- ========== 4. TECHS ========== -->
-<h2 align="center">🛠️ Tech & Tools</h2>
 <div align="center">
+  <img src="assets/h-tech.svg" alt="Tech Stack" />
+  <br/>
+  <br/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="C" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" />
@@ -42,55 +42,71 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="GitHub" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/181717" />
+    <img src="https://cdn.simpleicons.org/github/ffffff" height="40" alt="GitHub" />
+  </picture>
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="VS Code" />
 </div>
 
 ###
 
-<!-- ========== 5. STATS (dracula theme) ========== -->
-<h2 align="center">📊 GitHub Stats</h2>
+<!-- ========== 5. STATS (black & white theme) ========== -->
 <div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=sarkar-akash&show_icons=true&include_all_commits=true&count_private=true&theme=dracula" alt="GitHub stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarkar-akash&layout=compact&langs_count=5&theme=dracula" alt="Top languages" />
+  <img src="assets/h-stats.svg" alt="GitHub Stats" />
+  <br/>
+  <br/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sarkar-akash&show_icons=true&include_all_commits=true&count_private=true&bg_color=000000&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff&border_color=262B38" alt="GitHub stats" />
+  <!-- Top languages card (uncomment to enable)
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarkar-akash&layout=compact&langs_count=5&bg_color=000000&title_color=ffffff&text_color=c9d1d9&border_color=262B38" alt="Top languages" />
+  -->
 </div>
 
 ###
 
 <!-- ========== 6. PACMAN CONTRIBUTION GRAPH (needs the GitHub Action to run once) ========== -->
+<!--
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sarkar-akash/sarkar-akash/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sarkar-akash/sarkar-akash/output/pacman-contribution-graph.svg">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/sarkar-akash/sarkar-akash/output/pacman-contribution-graph.svg">
 </picture>
+-->
 
 ###
 
 <!-- ========== 7. MUSIC (static, edit the names anytime) ========== -->
-<h2 align="center">🎧 On Repeat</h2>
 <div align="center">
-  <img src="https://img.shields.io/badge/The_1975-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="The 1975" />
-  <img src="https://img.shields.io/badge/The_Neighbourhood-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="The Neighbourhood" />
-  <img src="https://img.shields.io/badge/Chase_Atlantic-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Chase Atlantic" />
+  <img src="assets/h-music.svg" alt="On Repeat" />
+  <br/>
+  <br/>
+  <img src="assets/artist-1975.svg" height="44" alt="The 1975" />
+  <img width="8" />
+  <img src="assets/artist-neighbourhood.svg" height="44" alt="The Neighbourhood" />
+  <img width="8" />
+  <img src="assets/artist-chase-atlantic.svg" height="44" alt="Chase Atlantic" />
 </div>
 
 ###
 
 <!-- ========== 8. SOCIALS (fill in the three links) ========== -->
-<h2 align="center">🌐 Let's Connect</h2>
 <div align="center">
+  <img src="assets/h-connect.svg" alt="Let's Connect" />
+  <br/>
+  <br/>
   <!-- Replace YOUR_LINKEDIN_URL with your LinkedIn profile link -->
   <a href="YOUR_LINKEDIN_URL" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <!-- Replace YOUR_DISCORD_LINK with your Discord profile or invite link -->
   <a href="YOUR_DISCORD_LINK" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+    <img src="https://img.shields.io/badge/Discord-111111?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
   <!-- Replace YOUR_EMAIL with your email address -->
   <a href="mailto:YOUR_EMAIL" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
 
@@ -98,5 +114,5 @@
 
 <!-- ========== 9. PROFILE VIEWS (footer) ========== -->
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=sarkar-akash.sarkar-akash" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=sarkar-akash&label=PROFILE%20VIEWS&style=for-the-badge&labelColor=000000&color=1f1f1f" alt="Profile views" />
 </div>

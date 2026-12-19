@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="242" height="64" viewBox="0 0 242 64" role="img" aria-label="ON REPEAT">
+  <title>ON REPEAT</title>
+  <rect x="0.75" y="0.75" width="240.5" height="62.5" rx="14" fill="#05060B" stroke="#262B38" stroke-width="1.5"/>
+  <rect x="12" y="12" width="40" height="40" rx="11" fill="#0B0B0F" stroke="#4D5464" stroke-width="1"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28 37V25l11-2v12"/><circle cx="25.5" cy="37" r="2.5" fill="#FFFFFF"/><circle cx="36.5" cy="35" r="2.5" fill="#FFFFFF"/>
+  </g>
+  <path d="M71 22h9v3h-9ZM68 25h3v3h-3ZM80 25h3v3h-3ZM68 28h3v3h-3ZM80 28h3v3h-3ZM68 31h3v3h-3ZM80 31h3v3h-3ZM68 34h3v3h-3ZM80 34h3v3h-3ZM68 37h3v3h-3ZM80 37h3v3h-3ZM71 40h9v3h-9ZM86 22h3v3h-3ZM98 22h3v3h-3ZM86 25h3v3h-3ZM98 25h3v3h-3ZM86 28h3v3h-3ZM98 28h3v3h-3ZM86 31h6v3h-6ZM98 31h3v3h-3ZM86 34h3v3h-3ZM92 34h3v3h-3ZM98 34h3v3h-3ZM86 37h3v3h-3ZM95 37h6v3h-6ZM86 40h3v3h-3ZM98 40h3v3h-3ZM113 22h12v3h-12ZM113 25h3v3h-3ZM125 25h3v3h-3ZM113 28h3v3h-3ZM125 28h3v3h-3ZM113 31h12v3h-12ZM113 34h3v3h-3ZM125 34h3v3h-3ZM113 37h3v3h-3ZM125 37h3v3h-3ZM113 40h3v3h-3ZM125 40h3v3h-3ZM131 22h15v3h-15ZM131 25h3v3h-3ZM131 28h3v3h-3ZM131 31h12v3h-12ZM131 34h3v3h-3ZM131 37h3v3h-3ZM131 40h15v3h-15ZM149 22h12v3h-12ZM149 25h3v3h-3ZM161 25h3v3h-3ZM149 28h3v3h-3ZM161 28h3v3h-3ZM149 31h12v3h-12ZM149 34h3v3h-3ZM149 37h3v3h-3ZM149 40h3v3h-3ZM167 22h15v3h-15ZM167 25h3v3h-3ZM167 28h3v3h-3ZM167 31h12v3h-12ZM167 34h3v3h-3ZM167 37h3v3h-3ZM167 40h15v3h-15ZM188 22h9v3h-9ZM185 25h3v3h-3ZM197 25h3v3h-3ZM185 28h3v3h-3ZM197 28h3v3h-3ZM185 31h3v3h-3ZM197 31h3v3h-3ZM185 34h15v3h-15ZM185 37h3v3h-3ZM197 37h3v3h-3ZM185 40h3v3h-3ZM197 40h3v3h-3ZM203 22h15v3h-15ZM209 25h3v3h-3ZM209 28h3v3h-3ZM209 31h3v3h-3ZM209 34h3v3h-3ZM209 37h3v3h-3ZM209 40h3v3h-3Z" fill="#FFFFFF" shape-rendering="crispEdges"/>
+</svg>
