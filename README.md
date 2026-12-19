@@ -9,9 +9,9 @@
 </p>
 
 <!-- ========== 3. GIF (PLACEHOLDER: replace the src with your own GIF link) ========== -->
-<div align="center">
+<!-- <div align="center">
   <img height="200" src="https://i.imgflip.com/65efzo.gif" alt="gif" />
-</div>
+</div> -->
 
 <br/>
 
@@ -43,7 +43,7 @@
 
 <br/>
 
-<!-- ========== 8. SOCIALS (fill in the three links) ========== -->
+<!-- ========== 8. SOCIALS ========== -->
 <div align="center">
   <img src="assets/panel-connect.svg" width="100%" alt="Let's Connect" />
 </div>
@@ -51,10 +51,7 @@
 <br/>
 
 <div align="center">
-  <!-- Replace YOUR_LINKEDIN_URL with your LinkedIn profile link -->
-  <!-- Replace YOUR_DISCORD_LINK with your Discord profile or invite link -->
-  <!-- Replace YOUR_EMAIL with your email address -->
-  <a href="YOUR_LINKEDIN_URL"><img src="assets/tile-linkedin.svg" height="56" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="YOUR_DISCORD_LINK"><img src="assets/tile-discord.svg" height="56" alt="Discord" /></a>&nbsp;&nbsp;<a href="mailto:YOUR_EMAIL"><img src="assets/tile-email.svg" height="56" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/akash-sarkar-86b787383/"><img src="assets/tile-linkedin.svg" height="56" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://discord.com/users/719553912780095488"><img src="assets/tile-discord.svg" height="56" alt="Discord" /></a>&nbsp;&nbsp;<a href="mailto:aksark06@gmail.com"><img src="assets/tile-email.svg" height="56" alt="Email" /></a>
 </div>
 
 <br/>
