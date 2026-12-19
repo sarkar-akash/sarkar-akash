@@ -1,0 +1,39 @@
+name: Refresh Profile Panels
+
+on:
+  schedule:
+    # Daily at 00:17 UTC
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-panels:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate dynamic profile panels
+        env:
+          GH_TOKEN: ${{ secrets.GH_STATS_TOKEN || github.token }}
+        run: python scripts/build_dynamic.py
+
+      - name: Commit and push updated panels if changed
+        run: |
+          if git diff --quiet -- assets/panel-stats.svg assets/panel-contributions.svg; then
+            echo "No panel changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/panel-stats.svg assets/panel-contributions.svg
+          git commit -m "chore: refresh profile panels"
+          git push

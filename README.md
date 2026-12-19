@@ -13,104 +13,51 @@
   <img height="200" src="https://i.imgflip.com/65efzo.gif" alt="gif" />
 </div>
 
-###
+<br/>
 
-<!-- ========== 4. TECHS ========== -->
+<!-- ========== 4. TECH STACK ========== -->
 <div align="center">
-  <img src="assets/h-tech.svg" alt="Tech Stack" />
-  <br/>
-  <br/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="C" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="Linux" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="Node.js" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="40" alt="Tailwind CSS" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
-  <img width="12" />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff" />
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/181717" />
-    <img src="https://cdn.simpleicons.org/github/ffffff" height="40" alt="GitHub" />
-  </picture>
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="VS Code" />
+  <img src="assets/panel-tech.svg" width="100%" alt="Tech Stack" />
 </div>
 
-###
+<br/>
 
-<!-- ========== 5. STATS (black & white theme) ========== -->
+<!-- ========== 5. GITHUB STATS ========== -->
 <div align="center">
-  <img src="assets/h-stats.svg" alt="GitHub Stats" />
-  <br/>
-  <br/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sarkar-akash&show_icons=true&include_all_commits=true&count_private=true&bg_color=000000&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff&border_color=262B38" alt="GitHub stats" />
-  <!-- Top languages card (uncomment to enable)
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarkar-akash&layout=compact&langs_count=5&bg_color=000000&title_color=ffffff&text_color=c9d1d9&border_color=262B38" alt="Top languages" />
-  -->
+  <img src="assets/panel-stats.svg" width="100%" alt="GitHub Stats" />
 </div>
 
-###
+<br/>
 
-<!-- ========== 6. PACMAN CONTRIBUTION GRAPH (needs the GitHub Action to run once) ========== -->
-<!--
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sarkar-akash/sarkar-akash/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sarkar-akash/sarkar-akash/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/sarkar-akash/sarkar-akash/output/pacman-contribution-graph.svg">
-</picture>
--->
-
-###
-
-<!-- ========== 7. MUSIC (static, edit the names anytime) ========== -->
+<!-- ========== 6. CONTRIBUTIONS ========== -->
 <div align="center">
-  <img src="assets/h-music.svg" alt="On Repeat" />
-  <br/>
-  <br/>
-  <img src="assets/artist-1975.svg" height="44" alt="The 1975" />
-  <img width="8" />
-  <img src="assets/artist-neighbourhood.svg" height="44" alt="The Neighbourhood" />
-  <img width="8" />
-  <img src="assets/artist-chase-atlantic.svg" height="44" alt="Chase Atlantic" />
+  <img src="assets/panel-contributions.svg" width="100%" alt="Contributions" />
 </div>
 
-###
+<br/>
+
+<!-- ========== 7. MUSIC (ON REPEAT) ========== -->
+<div align="center">
+  <img src="assets/panel-music.svg" width="100%" alt="On Repeat" />
+</div>
+
+<br/>
 
 <!-- ========== 8. SOCIALS (fill in the three links) ========== -->
 <div align="center">
-  <img src="assets/h-connect.svg" alt="Let's Connect" />
-  <br/>
-  <br/>
-  <!-- Replace YOUR_LINKEDIN_URL with your LinkedIn profile link -->
-  <a href="YOUR_LINKEDIN_URL" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <!-- Replace YOUR_DISCORD_LINK with your Discord profile or invite link -->
-  <a href="YOUR_DISCORD_LINK" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-111111?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-  <!-- Replace YOUR_EMAIL with your email address -->
-  <a href="mailto:YOUR_EMAIL" target="_blank">
-    <img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <img src="assets/panel-connect.svg" width="100%" alt="Let's Connect" />
 </div>
 
-###
+<br/>
+
+<div align="center">
+  <!-- Replace YOUR_LINKEDIN_URL with your LinkedIn profile link -->
+  <!-- Replace YOUR_DISCORD_LINK with your Discord profile or invite link -->
+  <!-- Replace YOUR_EMAIL with your email address -->
+  <a href="YOUR_LINKEDIN_URL"><img src="assets/tile-linkedin.svg" height="56" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="YOUR_DISCORD_LINK"><img src="assets/tile-discord.svg" height="56" alt="Discord" /></a>&nbsp;&nbsp;<a href="mailto:YOUR_EMAIL"><img src="assets/tile-email.svg" height="56" alt="Email" /></a>
+</div>
+
+<br/>
 
 <!-- ========== 9. PROFILE VIEWS (footer) ========== -->
 <div align="center">

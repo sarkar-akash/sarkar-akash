@@ -3,126 +3,109 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>sarkar-akash SVG Asset Preview</title>
+  <title>sarkar-akash · Phase 1 Panel Preview</title>
   <style>
     * { box-sizing: border-box; }
     body {
       margin: 0;
       padding: 24px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       background: #161b22;
       color: #e6edf3;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     }
     h1 {
-      font-size: 16px;
+      font-size: 15px;
       font-weight: 600;
       margin: 0 0 18px;
       letter-spacing: 0.04em;
     }
     .panel {
-      background: var(--panel-bg);
-      color: var(--panel-fg);
-      border: 1px solid var(--panel-border);
-      border-radius: 12px;
-      padding: 24px;
-      margin-bottom: 24px;
       max-width: 960px;
+      background: var(--bg);
+      color: var(--fg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px 30px;
+      margin-bottom: 24px;
     }
     .panel h2 {
-      font-size: 13px;
-      font-weight: 600;
+      font-size: 12px;
       margin: 0 0 18px;
-      color: var(--panel-muted);
+      color: var(--muted);
       text-transform: uppercase;
       letter-spacing: 0.08em;
     }
-    .group {
-      margin-bottom: 20px;
+    .stack {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
     }
-    .group:last-child {
-      margin-bottom: 0;
-    }
-    .label {
+    .item span {
       display: block;
       font-size: 11px;
-      color: var(--panel-muted);
-      margin-bottom: 8px;
+      color: var(--muted);
+      margin-bottom: 6px;
     }
-    .banner {
+    .full {
       display: block;
       width: 100%;
       max-width: 900px;
       height: auto;
     }
-    .row {
+    .tiles {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
-      align-items: center;
+      gap: 14px;
+      justify-content: center;
+      padding-top: 4px;
     }
-    .row img {
+    .tiles img {
       display: block;
       height: auto;
     }
   </style>
 </head>
 <body>
-  <h1>sarkar-akash · Phase 1 SVG Assets Preview (&lt;img&gt; render check)</h1>
+  <h1>sarkar-akash · Void Panels Preview (&lt;img&gt; render check, 900px README width)</h1>
   
-    <section class="panel" style="--panel-bg:#0d1117;--panel-fg:#e6edf3;--panel-muted:#8b949e;--panel-border:#30363d;">
-      <h2>GitHub Dark Mode (#0d1117)</h2>
-
-      <div class="group">
-        <span class="label">banner.svg</span>
-        <img src="banner.svg" alt="AKASH SARKAR banner" class="banner">
-      </div>
-
-      <div class="group">
-        <span class="label">Section headers</span>
-        <div class="row">
-          <img src="h-tech.svg" alt="TECH STACK">
-          <img src="h-stats.svg" alt="GITHUB STATS">
-          <img src="h-music.svg" alt="ON REPEAT">
-          <img src="h-connect.svg" alt="LET'S CONNECT">
+  <section class="panel" style="--bg:#0d1117;--fg:#e6edf3;--muted:#8b949e;--border:#30363d;">
+    <h2>GitHub Dark Mode (#0d1117)</h2>
+    <div class="stack">
+      <div class="item"><span>banner.svg</span><img src="banner.svg" alt="AKASH SARKAR" class="full"></div>
+      <div class="item"><span>panel-tech.svg</span><img src="panel-tech.svg" alt="TECH STACK" class="full"></div>
+      <div class="item"><span>panel-stats.svg (sample)</span><img src="panel-stats.svg" alt="GITHUB STATS" class="full"></div>
+      <div class="item"><span>panel-contributions.svg (sample)</span><img src="panel-contributions.svg" alt="CONTRIBUTIONS" class="full"></div>
+      <div class="item"><span>panel-music.svg</span><img src="panel-music.svg" alt="ON REPEAT" class="full"></div>
+      <div class="item"><span>panel-connect.svg</span><img src="panel-connect.svg" alt="LET'S CONNECT" class="full"></div>
+      <div class="item">
+        <span>tile-linkedin.svg / tile-discord.svg / tile-email.svg</span>
+        <div class="tiles">
+          <img src="tile-linkedin.svg" alt="LINKEDIN">
+          <img src="tile-discord.svg" alt="DISCORD">
+          <img src="tile-email.svg" alt="EMAIL">
         </div>
       </div>
-
-      <div class="group">
-        <span class="label">Artist pills</span>
-        <div class="row">
-          <img src="artist-1975.svg" alt="THE 1975">
-          <img src="artist-neighbourhood.svg" alt="THE NEIGHBOURHOOD">
-          <img src="artist-chase-atlantic.svg" alt="CHASE ATLANTIC">
-        </div>
-      </div>
-    </section>
+    </div>
+  </section>
   
-    <section class="panel" style="--panel-bg:#ffffff;--panel-fg:#1f2328;--panel-muted:#656d76;--panel-border:#d0d7de;">
-      <h2>GitHub Light Mode (#ffffff)</h2>
-
-      <div class="group">
-        <span class="label">banner.svg</span>
-        <img src="banner.svg" alt="AKASH SARKAR banner" class="banner">
-      </div>
-
-      <div class="group">
-        <span class="label">Section headers</span>
-        <div class="row">
-          <img src="h-tech.svg" alt="TECH STACK">
-          <img src="h-stats.svg" alt="GITHUB STATS">
-          <img src="h-music.svg" alt="ON REPEAT">
-          <img src="h-connect.svg" alt="LET'S CONNECT">
+  <section class="panel" style="--bg:#ffffff;--fg:#1f2328;--muted:#656d76;--border:#d0d7de;">
+    <h2>GitHub Light Mode (#ffffff)</h2>
+    <div class="stack">
+      <div class="item"><span>banner.svg</span><img src="banner.svg" alt="AKASH SARKAR" class="full"></div>
+      <div class="item"><span>panel-tech.svg</span><img src="panel-tech.svg" alt="TECH STACK" class="full"></div>
+      <div class="item"><span>panel-stats.svg (sample)</span><img src="panel-stats.svg" alt="GITHUB STATS" class="full"></div>
+      <div class="item"><span>panel-contributions.svg (sample)</span><img src="panel-contributions.svg" alt="CONTRIBUTIONS" class="full"></div>
+      <div class="item"><span>panel-music.svg</span><img src="panel-music.svg" alt="ON REPEAT" class="full"></div>
+      <div class="item"><span>panel-connect.svg</span><img src="panel-connect.svg" alt="LET'S CONNECT" class="full"></div>
+      <div class="item">
+        <span>tile-linkedin.svg / tile-discord.svg / tile-email.svg</span>
+        <div class="tiles">
+          <img src="tile-linkedin.svg" alt="LINKEDIN">
+          <img src="tile-discord.svg" alt="DISCORD">
+          <img src="tile-email.svg" alt="EMAIL">
         </div>
       </div>
-
-      <div class="group">
-        <span class="label">Artist pills</span>
-        <div class="row">
-          <img src="artist-1975.svg" alt="THE 1975">
-          <img src="artist-neighbourhood.svg" alt="THE NEIGHBOURHOOD">
-          <img src="artist-chase-atlantic.svg" alt="CHASE ATLANTIC">
-        </div>
-      </div>
-    </section>
+    </div>
+  </section>
 </body>
 </html>
