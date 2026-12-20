@@ -5,10 +5,10 @@
 
 <!-- ========== 2. INTRO ========== -->
 <p align="center">
-  2nd year B.Tech CSE student who loves learning new things, writing code, and exploring cybersecurity.
+  2nd year B.Tech CSE student who loves learning new things, writing code and exploring cybersecurity.
 </p>
 
-<!-- ========== 3. GIF (PLACEHOLDER: replace the src with your own GIF link) ========== -->
+<!-- ========== 3. GIF ========== -->
 <!-- <div align="center">
   <img height="200" src="https://i.imgflip.com/65efzo.gif" alt="gif" />
 </div> -->
